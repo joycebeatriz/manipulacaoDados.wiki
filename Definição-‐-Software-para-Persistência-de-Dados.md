@@ -1,0 +1,1 @@
+Persistência de Dados em Software é a capacidade de um programa armazenar e recuperar informações de forma confiável, permitindo que os dados sejam preservados entre execuções e reinicializações, garantindo a continuidade da informação.
